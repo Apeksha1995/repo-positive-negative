@@ -1,0 +1,71 @@
+File,Line,Case,Expected,Reason
+positive/should-detect.env,1,AWS Access Key Id,Detected,Valid format for the rule
+positive/should-detect.env,2,AWS Secret Access Key,Detected,Valid format for the rule
+positive/should-detect.env,3,GitHub Personal Access Token,Detected,Valid format for the rule
+positive/should-detect.env,4,Slack Token,Detected,Valid format for the rule
+positive/should-detect.env,5,Stripe Secret Key,Detected,Valid format for the rule
+positive/should-detect.env,6,Databricks API Token,Detected,Valid format for the rule
+positive/should-detect.env,7,Twilio API Key,Detected,Valid format for the rule
+positive/should-detect.env,8,Shopify Token,Detected,Valid format for the rule
+positive/should-detect.env,9,SendGrid API Token,Detected,Valid format for the rule
+positive/should-detect.env,10,Npm Access Token,Detected,Valid format for the rule
+positive/should-detect.env,11,Heroku API Key,Detected,Valid format for the rule
+positive/should-detect.env,12,Email Address,Detected,Valid format for the rule
+positive/should-detect.env,13,Social Security Number (SSN),Detected,Valid format for the rule
+negative/wrong-format.env,1,"AWS Access Key Id, 1 character short",Not detected,Wrong length
+negative/wrong-format.env,2,"AWS Access Key Id, wrong prefix AKIB",Not detected,Wrong prefix
+negative/wrong-format.env,3,"AWS Secret Access Key, 39 characters",Not detected,Wrong length
+negative/wrong-format.env,4,"GitHub PAT, 1 character short",Not detected,Wrong length
+negative/wrong-format.env,5,"GitHub PAT, wrong prefix ghx_",Not detected,Wrong prefix
+negative/wrong-format.env,6,"Slack Token, 9 characters after prefix",Not detected,Wrong length
+negative/wrong-format.env,7,"Slack Token, wrong prefix xoxz-",Not detected,Wrong prefix
+negative/wrong-format.env,8,"Stripe Secret Key, 9 characters after prefix",Not detected,Wrong length
+negative/wrong-format.env,9,"Stripe Secret Key, wrong prefix sk_prod_",Not detected,Wrong prefix
+negative/wrong-format.env,10,"Databricks API Token, characters outside a-h and 0-9",Not detected,Wrong character set
+negative/wrong-format.env,11,"Twilio API Key, non-hex characters",Not detected,Wrong character set
+negative/wrong-format.env,12,"Shopify Token, 1 character short",Not detected,Wrong length
+negative/wrong-format.env,13,"Shopify Token, wrong prefix shpxx_",Not detected,Wrong prefix
+negative/wrong-format.env,14,"SendGrid API Token, 1 character short",Not detected,Wrong length
+negative/wrong-format.env,15,"Npm Access Token, 1 character short",Not detected,Wrong length
+negative/wrong-format.env,16,"Heroku API Key, last group 1 character short",Not detected,Wrong length
+negative/wrong-format.env,17,Email written without @,Not detected,Wrong format
+negative/wrong-format.env,18,Email without a top-level domain,Not detected,Wrong format
+negative/wrong-format.env,19,"SSN, 1 digit short",Not detected,Wrong length
+negative/missing-keyword.env,1,UUID without the heroku keyword,Not detected,Rule needs the vendor keyword on the line
+negative/missing-keyword.env,2,32 hex characters without a vendor keyword,Not detected,Rule needs the vendor keyword on the line
+negative/missing-keyword.env,3,64 characters without the discord keyword,Not detected,Rule needs the vendor keyword on the line
+negative/missing-keyword.env,4,SSN-shaped number without an SSN keyword,Not detected,Rule needs the keyword before the number
+negative/placeholder-values.env,1,"AWS documentation key, contains EXAMPLE",Not detected,Suppressed by allow-rule: Avoid example content
+negative/placeholder-values.env,2,Stripe key with sk_test_ prefix,Not detected,Suppressed by allow-rule: Avoid test content
+negative/placeholder-values.env,3,Slack Token containing changeme,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/placeholder-values.env,4,GitHub PAT containing abcdef,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/placeholder-values.env,5,Shopify Token containing 123456789,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/placeholder-values.env,6,Databricks token containing abc123,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/placeholder-values.env,7,Twilio key containing 0987654321,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/placeholder-values.env,8,SendGrid token containing qwerty,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/placeholder-values.env,9,Npm token containing secret123,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/placeholder-values.env,10,Npm token containing password,Not detected,Suppressed by allow-rule: Generic placeholder
+negative/references.env,1,Environment variable reference,Not detected,No secret value on the line
+negative/references.env,2,Environment variable reference,Not detected,No secret value on the line
+negative/references.env,3,Placeholder in angle brackets,Not detected,No secret value on the line
+negative/references.env,4,Lookup in code,Not detected,No secret value on the line
+negative/references.env,5,Empty value,Not detected,No secret value on the line
+negative/references.env,6,Template reference,Not detected,No secret value on the line
+examples/sample-config.env,1,Valid AWS Access Key Id in a skipped path,Not detected,Suppressed by allow-rule: Avoid example files and paths
+examples/sample-config.env,2,Valid GitHub PAT in a skipped path,Not detected,Suppressed by allow-rule: Avoid example files and paths
+examples/sample-config.env,3,Valid Slack Token in a skipped path,Not detected,Suppressed by allow-rule: Avoid example files and paths
+test/fixtures.env,1,Valid AWS Access Key Id in a skipped path,Not detected,Suppressed by allow-rule: Avoid test files and paths
+test/fixtures.env,2,Valid GitHub PAT in a skipped path,Not detected,Suppressed by allow-rule: Avoid test files and paths
+test/fixtures.env,3,Valid Slack Token in a skipped path,Not detected,Suppressed by allow-rule: Avoid test files and paths
+app/node_modules/demo-pkg/config.env,1,Valid AWS Access Key Id in a skipped path,Not detected,Suppressed by allow-rule: Skip specific directories (node_modules)
+app/node_modules/demo-pkg/config.env,2,Valid GitHub PAT in a skipped path,Not detected,Suppressed by allow-rule: Skip specific directories (node_modules)
+app/node_modules/demo-pkg/config.env,3,Valid Slack Token in a skipped path,Not detected,Suppressed by allow-rule: Skip specific directories (node_modules)
+vendor/go.sum,1,Valid AWS Access Key Id in a skipped path,Not detected,Suppressed by allow-rule: Skip specific files (go.sum)
+vendor/go.sum,2,Valid GitHub PAT in a skipped path,Not detected,Suppressed by allow-rule: Skip specific files (go.sum)
+vendor/go.sum,3,Valid Slack Token in a skipped path,Not detected,Suppressed by allow-rule: Skip specific files (go.sum)
+assets/logo.svg,1,Valid AWS Access Key Id in a skipped path,Not detected,Suppressed by allow-rule: Skip specific file extensions (.svg)
+assets/logo.svg,2,Valid GitHub PAT in a skipped path,Not detected,Suppressed by allow-rule: Skip specific file extensions (.svg)
+assets/logo.svg,3,Valid Slack Token in a skipped path,Not detected,Suppressed by allow-rule: Skip specific file extensions (.svg)
+docs/report.html,1,Valid AWS Access Key Id in a skipped path,Not detected,Suppressed by allow-rule: Skip document file extensions (.html)
+docs/report.html,2,Valid GitHub PAT in a skipped path,Not detected,Suppressed by allow-rule: Skip document file extensions (.html)
+docs/report.html,3,Valid Slack Token in a skipped path,Not detected,Suppressed by allow-rule: Skip document file extensions (.html)

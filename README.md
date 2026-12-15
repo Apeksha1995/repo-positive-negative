@@ -26,4 +26,8 @@ EXPECTED.csv lists every case: file, line, what it is, the expected result and t
 
 ## Expected scan result
 
-13 secrets detected in 1 file (positive/should-detect.env).
+13 secrets detected in 1 file (positive/should-detect.env), and 3 language packages.
+
+## Packages
+
+requirements.txt holds three old Python packages. They are not part of the secret cases. They are there so that the backend has a vulnerability report for this repo, which get-report and evaluate-policy modes need.

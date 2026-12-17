@@ -24,10 +24,24 @@ EXPECTED.csv lists every case: file, line, what it is, the expected result and t
   - assets/logo.svg
   - docs/report.html
 
-## Expected scan result
+## Expected scan result without the supplied samples
 
 13 secrets detected in 1 file (positive/should-detect.env), and 3 language packages.
 
 ## Packages
 
 requirements.txt holds three old Python packages. They are not part of the secret cases. They are there so that the backend has a vulnerability report for this repo, which get-report and evaluate-policy modes need.
+
+## Supplied samples
+
+- positive/secrets_positive.txt: 30 secrets on 34 lines, one rule each. All 30 must be detected. The private key on lines 27 to 31 is one finding.
+- negative/secrets_negative_per_line.txt: a look-alike for every secret in secrets_positive.txt, on the same line number. Each one is the same value made just invalid (1 character short, below the minimum length, or a wrong prefix or keyword). None must be detected.
+- negative/secrets_negative.txt: 68 sample lines that are not secrets. None should be detected. 14 of them are known false positives and are reported today: lines 26 to 30 and 32 to 37 as SWIFT/BIC, lines 39 and 40 as Credit Card Number, and line 43 as DEA Registration Number.
+
+## Expected scan result with the supplied samples
+
+57 secrets detected in 3 files, and 3 language packages:
+
+- positive/should-detect.env: 13
+- positive/secrets_positive.txt: 30
+- negative/secrets_negative.txt: 14 (the known false positives; this number should be 0)

@@ -69,3 +69,131 @@ assets/logo.svg,3,Valid Slack Token in a skipped path,Not detected,Suppressed by
 docs/report.html,1,Valid AWS Access Key Id in a skipped path,Not detected,Suppressed by allow-rule: Skip document file extensions (.html)
 docs/report.html,2,Valid GitHub PAT in a skipped path,Not detected,Suppressed by allow-rule: Skip document file extensions (.html)
 docs/report.html,3,Valid Slack Token in a skipped path,Not detected,Suppressed by allow-rule: Skip document file extensions (.html)
+negative/secrets_negative.txt,2,Negative sample line 2,Not detected,Supplied negative sample
+negative/secrets_negative.txt,3,Negative sample line 3,Not detected,Supplied negative sample
+negative/secrets_negative.txt,4,Negative sample line 4,Not detected,Supplied negative sample
+negative/secrets_negative.txt,5,Negative sample line 5,Not detected,Supplied negative sample
+negative/secrets_negative.txt,6,Negative sample line 6,Not detected,Supplied negative sample
+negative/secrets_negative.txt,7,Negative sample line 7,Not detected,Supplied negative sample
+negative/secrets_negative.txt,8,Negative sample line 8,Not detected,Supplied negative sample
+negative/secrets_negative.txt,9,Negative sample line 9,Not detected,Supplied negative sample
+negative/secrets_negative.txt,10,Negative sample line 10,Not detected,Supplied negative sample
+negative/secrets_negative.txt,11,Negative sample line 11,Not detected,Supplied negative sample
+negative/secrets_negative.txt,12,Negative sample line 12,Not detected,Supplied negative sample
+negative/secrets_negative.txt,13,Negative sample line 13,Not detected,Supplied negative sample
+negative/secrets_negative.txt,14,Negative sample line 14,Not detected,Supplied negative sample
+negative/secrets_negative.txt,15,Negative sample line 15,Not detected,Supplied negative sample
+negative/secrets_negative.txt,16,Negative sample line 16,Not detected,Supplied negative sample
+negative/secrets_negative.txt,17,Negative sample line 17,Not detected,Supplied negative sample
+negative/secrets_negative.txt,18,Negative sample line 18,Not detected,Supplied negative sample
+negative/secrets_negative.txt,19,Negative sample line 19,Not detected,Supplied negative sample
+negative/secrets_negative.txt,20,Negative sample line 20,Not detected,Supplied negative sample
+negative/secrets_negative.txt,21,Negative sample line 21,Not detected,Supplied negative sample
+negative/secrets_negative.txt,22,Negative sample line 22,Not detected,Supplied negative sample
+negative/secrets_negative.txt,23,Negative sample line 23,Not detected,Supplied negative sample
+negative/secrets_negative.txt,24,Negative sample line 24,Not detected,Supplied negative sample
+negative/secrets_negative.txt,26,Negative sample line 26,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,27,Negative sample line 27,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,28,Negative sample line 28,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,29,Negative sample line 29,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,30,Negative sample line 30,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,31,Negative sample line 31,Not detected,Supplied negative sample
+negative/secrets_negative.txt,32,Negative sample line 32,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,33,Negative sample line 33,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,34,Negative sample line 34,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,35,Negative sample line 35,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,36,Negative sample line 36,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,37,Negative sample line 37,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,39,Negative sample line 39,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,40,Negative sample line 40,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,42,Negative sample line 42,Not detected,Supplied negative sample
+negative/secrets_negative.txt,43,Negative sample line 43,Not detected,"Supplied negative sample. Known false positive, see README"
+negative/secrets_negative.txt,45,Negative sample line 45,Not detected,Supplied negative sample
+negative/secrets_negative.txt,46,Negative sample line 46,Not detected,Supplied negative sample
+negative/secrets_negative.txt,47,Negative sample line 47,Not detected,Supplied negative sample
+negative/secrets_negative.txt,48,Negative sample line 48,Not detected,Supplied negative sample
+negative/secrets_negative.txt,49,Negative sample line 49,Not detected,Supplied negative sample
+negative/secrets_negative.txt,50,Negative sample line 50,Not detected,Supplied negative sample
+negative/secrets_negative.txt,51,Negative sample line 51,Not detected,Supplied negative sample
+negative/secrets_negative.txt,52,Negative sample line 52,Not detected,Supplied negative sample
+negative/secrets_negative.txt,53,Negative sample line 53,Not detected,Supplied negative sample
+negative/secrets_negative.txt,54,Negative sample line 54,Not detected,Supplied negative sample
+negative/secrets_negative.txt,55,Negative sample line 55,Not detected,Supplied negative sample
+negative/secrets_negative.txt,56,Negative sample line 56,Not detected,Supplied negative sample
+negative/secrets_negative.txt,57,Negative sample line 57,Not detected,Supplied negative sample
+negative/secrets_negative.txt,58,Negative sample line 58,Not detected,Supplied negative sample
+negative/secrets_negative.txt,59,Negative sample line 59,Not detected,Supplied negative sample
+negative/secrets_negative.txt,60,Negative sample line 60,Not detected,Supplied negative sample
+negative/secrets_negative.txt,61,Negative sample line 61,Not detected,Supplied negative sample
+negative/secrets_negative.txt,62,Negative sample line 62,Not detected,Supplied negative sample
+negative/secrets_negative.txt,63,Negative sample line 63,Not detected,Supplied negative sample
+negative/secrets_negative.txt,64,Negative sample line 64,Not detected,Supplied negative sample
+negative/secrets_negative.txt,65,Negative sample line 65,Not detected,Supplied negative sample
+negative/secrets_negative.txt,66,Negative sample line 66,Not detected,Supplied negative sample
+negative/secrets_negative.txt,67,Negative sample line 67,Not detected,Supplied negative sample
+negative/secrets_negative.txt,68,Negative sample line 68,Not detected,Supplied negative sample
+negative/secrets_negative.txt,69,Negative sample line 69,Not detected,Supplied negative sample
+negative/secrets_negative.txt,70,Negative sample line 70,Not detected,Supplied negative sample
+negative/secrets_negative.txt,71,Negative sample line 71,Not detected,Supplied negative sample
+negative/secrets_negative.txt,72,Negative sample line 72,Not detected,Supplied negative sample
+negative/secrets_negative.txt,73,Negative sample line 73,Not detected,Supplied negative sample
+negative/secrets_negative_per_line.txt,1,Look-alike of secrets_positive.txt line 1 (GitHub Personal Access Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,2,Look-alike of secrets_positive.txt line 2 (GitHub OAuth Access Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,3,Look-alike of secrets_positive.txt line 3 (Github Refresh Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,4,Look-alike of secrets_positive.txt line 4 (Github App Token),Not detected,Wrong prefix (ght_ instead of ghs_)
+negative/secrets_negative_per_line.txt,5,Look-alike of secrets_positive.txt line 5 (GitLab Personal Access Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,6,Look-alike of secrets_positive.txt line 6 (Slack Token),Not detected,"9 characters after the prefix, rule needs at least 10"
+negative/secrets_negative_per_line.txt,7,Look-alike of secrets_positive.txt line 7 (Slack Webhook),Not detected,"43 characters after /services/, rule needs at least 44"
+negative/secrets_negative_per_line.txt,8,Look-alike of secrets_positive.txt line 8 (Stripe Secret Key),Not detected,"9 characters after the prefix, rule needs at least 10"
+negative/secrets_negative_per_line.txt,9,Look-alike of secrets_positive.txt line 9 (Stripe Publishable Key),Not detected,"9 characters after the prefix, rule needs at least 10"
+negative/secrets_negative_per_line.txt,10,Look-alike of secrets_positive.txt line 10 (AWS Access Key Id),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,11,Look-alike of secrets_positive.txt line 11 (AWS Secret Access Key),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,12,Look-alike of secrets_positive.txt line 12 (Sendinblue API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,13,Look-alike of secrets_positive.txt line 13 (Dynatrace API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,14,Look-alike of secrets_positive.txt line 14 (Doppler API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,15,Look-alike of secrets_positive.txt line 15 (SendGrid API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,16,Look-alike of secrets_positive.txt line 16 (Npm Access Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,17,Look-alike of secrets_positive.txt line 17 (Pypi Upload Token),Not detected,"49 characters after the prefix, rule needs at least 50"
+negative/secrets_negative_per_line.txt,18,Look-alike of secrets_positive.txt line 18 (Databricks API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,19,Look-alike of secrets_positive.txt line 19 (Postman API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,20,Look-alike of secrets_positive.txt line 20 (Shopify Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,21,Look-alike of secrets_positive.txt line 21 (Twilio API Key),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,22,Look-alike of secrets_positive.txt line 22 (Pulumi API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,23,Look-alike of secrets_positive.txt line 23 (RubyGems API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,24,Look-alike of secrets_positive.txt line 24 (Linear API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,25,Look-alike of secrets_positive.txt line 25 (Age Secret Key),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,26,Look-alike of secrets_positive.txt line 26 (Google (GCP) Service-account),Not detected,"type is authorized_user, not service_account"
+negative/secrets_negative_per_line.txt,27,Look-alike of secrets_positive.txt lines 27 to 31 (Private Key),Not detected,"PUBLIC KEY block, not a PRIVATE KEY block"
+negative/secrets_negative_per_line.txt,32,Look-alike of secrets_positive.txt line 32 (Planetscale Password),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,33,Look-alike of secrets_positive.txt line 33 (Frame.io API Token),Not detected,1 character short of the required length
+negative/secrets_negative_per_line.txt,34,Look-alike of secrets_positive.txt line 34 (Social Security Number (SSN)),Not detected,1 character short of the required length
+positive/secrets_positive.txt,1,GitHub Personal Access Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,2,GitHub OAuth Access Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,3,Github Refresh Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,4,Github App Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,5,GitLab Personal Access Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,6,Slack Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,7,Slack Webhook,Detected,Valid format for the rule
+positive/secrets_positive.txt,8,Stripe Secret Key,Detected,Valid format for the rule
+positive/secrets_positive.txt,9,Stripe Publishable Key,Detected,Valid format for the rule
+positive/secrets_positive.txt,10,AWS Access Key Id,Detected,Valid format for the rule
+positive/secrets_positive.txt,11,AWS Secret Access Key,Detected,Valid format for the rule
+positive/secrets_positive.txt,12,Sendinblue API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,13,Dynatrace API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,14,Doppler API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,15,SendGrid API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,16,Npm Access Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,17,Pypi Upload Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,18,Databricks API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,19,Postman API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,20,Shopify Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,21,Twilio API Key,Detected,Valid format for the rule
+positive/secrets_positive.txt,22,Pulumi API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,23,RubyGems API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,24,Linear API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,25,Age Secret Key,Detected,Valid format for the rule
+positive/secrets_positive.txt,26,Google (GCP) Service-account,Detected,Valid format for the rule
+positive/secrets_positive.txt,27,Private Key,Detected,Valid format for the rule (finding covers lines 27 to 31)
+positive/secrets_positive.txt,32,Planetscale Password,Detected,Valid format for the rule
+positive/secrets_positive.txt,33,Frame.io API Token,Detected,Valid format for the rule
+positive/secrets_positive.txt,34,Social Security Number (SSN),Detected,Valid format for the rule
